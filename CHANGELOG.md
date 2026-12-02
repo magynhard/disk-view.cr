@@ -1,5 +1,25 @@
 # Changelog
 
+## [0.1.5] - 2026-12-02
+
+### Added
+- Built-in AppImage updater with 24-hour automatic startup checks, an update
+  banner and dialog with release notes, SHA-256 verification, atomic in-place
+  replacement (with `pkexec` fallback for read-only directories), and one-click
+  relaunch.
+- **Check for Updates** menu item in Flatpak builds that opens Disk View directly
+  in GNOME Software or Discover when available.
+- Non-interactive CLI options (`--help`, `--version`, `--check-update`,
+  `--self-update --yes`, and `--format=text|json`).
+- Signed multi-architecture (`x86_64` and `aarch64`) Flatpak repository assembly,
+  `.flatpakref` distribution support, and optimized FTPS publication with HTTP
+  Keep-Alive pre-checks and directory caching.
+- Translations for all new updater messages across all 44 supported languages.
+
+### Changed
+- Fetch `gettext.cr` from its GitHub mirror to avoid Codeberg rate limits during
+  CI builds.
+
 ## [0.1.4] - 2026-11-20
 
 ### Added
@@ -74,6 +94,7 @@
   Italian, Polish, Korean and Japanese.
 - Application metadata, icon and installation instructions.
 
+[0.1.5]: https://github.com/magynhard/disk-view.cr/compare/0.1.4...0.1.5
 [0.1.4]: https://github.com/magynhard/disk-view.cr/compare/0.1.3...0.1.4
 [0.1.3]: https://github.com/magynhard/disk-view.cr/compare/0.1.2...0.1.3
 [0.1.2]: https://github.com/magynhard/disk-view.cr/compare/0.1.1...0.1.2
