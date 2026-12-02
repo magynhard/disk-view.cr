@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Disk View 0.1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/magynhard/disk-view.cr/issues\n"
-"POT-Creation-Date: 2026-11-14 20:29+0100\n"
+"POT-Creation-Date: 2026-12-02 17:57+0100\n"
 "PO-Revision-Date: 2026-10-25 00:00+0000\n"
 "Last-Translator: Matthäus J. N. Beyrle\n"
 "Language-Team: German\n"
@@ -12,43 +12,47 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: src/window.cr:26 src/window.cr:33
+#: src/window.cr:68 src/window.cr:75
 msgid "Refresh"
 msgstr "Aktualisieren"
 
-#: src/window.cr:31
+#: src/window.cr:73
 msgid "Main menu"
 msgstr "Hauptmenü"
 
-#: src/window.cr:34
+#: src/window.cr:77
+msgid "Check for Updates"
+msgstr "Nach Updates suchen"
+
+#: src/window.cr:79
 msgid "About Disk View"
 msgstr "Über Disk View"
 
-#: src/window.cr:35 src/window.cr:258
+#: src/window.cr:80 src/window.cr:325 src/window.cr:840
 msgid "Close"
 msgstr "Schließen"
 
-#: src/window.cr:46
+#: src/window.cr:91
 msgid "Drives & Partitions"
 msgstr "Laufwerke & Partitionen"
 
-#: src/window.cr:52
+#: src/window.cr:97
 msgid "Size units"
 msgstr "Größeneinheiten"
 
-#: src/window.cr:55
+#: src/window.cr:100
 msgid "Gibibytes (GiB)"
 msgstr "Gibibyte (GiB)"
 
-#: src/window.cr:57
+#: src/window.cr:102
 msgid "Gigabytes (GB)"
 msgstr "Gigabyte (GB)"
 
-#: src/window.cr:73
+#: src/window.cr:118
 msgid "Used space · refreshes automatically every 15 seconds"
 msgstr "Belegter Speicher · automatische Aktualisierung alle 15 Sekunden"
 
-#: src/window.cr:133
+#: src/window.cr:200
 msgid ""
 "Drives, partitions and disk usage at a glance.\n"
 "Built with Crystal, GTK4 and libadwaita."
@@ -56,69 +60,69 @@ msgstr ""
 "Laufwerke, Partitionen und Speicherbelegung auf einen Blick.\n"
 "Entwickelt mit Crystal, GTK4 und libadwaita."
 
-#: src/window.cr:162
+#: src/window.cr:229
 msgid "Other filesystems / Network"
 msgstr "Weitere Dateisysteme / Netzwerk"
 
-#: src/window.cr:170
+#: src/window.cr:237
 msgid "%{count} drive"
 msgid_plural "%{count} drives"
 msgstr[0] "%{count} Laufwerk"
 msgstr[1] "%{count} Laufwerke"
 
-#: src/window.cr:170
+#: src/window.cr:237
 msgid "%{drives} · Updated %{time}"
 msgstr "%{drives} · Stand %{time}"
 
-#: src/window.cr:172
+#: src/window.cr:239
 msgid "Could not read drives: %{error}"
 msgstr "Laufwerke konnten nicht gelesen werden: %{error}"
 
-#: src/window.cr:202
+#: src/window.cr:269
 msgid "Reading …"
 msgstr "Wird gelesen …"
 
-#: src/window.cr:229
+#: src/window.cr:296
 msgid "System filesystems cannot be unmounted here."
 msgstr "Systemdateisysteme können hier nicht ausgehängt werden."
 
-#: src/window.cr:231
+#: src/window.cr:298
 msgid "No mountable filesystem"
 msgstr "Kein einhängbares Dateisystem"
 
-#: src/window.cr:233
+#: src/window.cr:300
 msgid "Unmount all filesystems"
 msgstr "Alle Dateisysteme aushängen"
 
-#: src/window.cr:233
+#: src/window.cr:300
 msgid "Mount all filesystems"
 msgstr "Alle Dateisysteme einhängen"
 
-#: src/window.cr:235
+#: src/window.cr:302
 msgid "Unmount filesystem"
 msgstr "Dateisystem aushängen"
 
-#: src/window.cr:235
+#: src/window.cr:302
 msgid "Mount filesystem"
 msgstr "Dateisystem einhängen"
 
-#: src/window.cr:249
+#: src/window.cr:316
 msgid "Mounting filesystems …"
 msgstr "Dateisysteme werden eingehängt …"
 
-#: src/window.cr:249
+#: src/window.cr:316
 msgid "Unmounting filesystems …"
 msgstr "Dateisysteme werden ausgehängt …"
 
-#: src/window.cr:255
+#: src/window.cr:322
 msgid "Filesystem operation completed"
 msgstr "Dateisystemaktion abgeschlossen"
 
-#: src/window.cr:257
+#: src/window.cr:324
 msgid "Filesystem operation failed"
 msgstr "Dateisystemaktion fehlgeschlagen"
 
-#: src/window.cr:257
+#: src/window.cr:324
 msgid ""
 "The following operations failed:\n"
 "%{errors}"
@@ -126,43 +130,43 @@ msgstr ""
 "Folgende Aktionen sind fehlgeschlagen:\n"
 "%{errors}"
 
-#: src/window.cr:317 src/window.cr:358 src/window.cr:397
+#: src/window.cr:384 src/window.cr:425 src/window.cr:464
 msgid "%{size} total"
 msgstr "%{size} gesamt"
 
-#: src/window.cr:318 src/window.cr:384
+#: src/window.cr:385 src/window.cr:451
 msgid "%{state} · Usage unknown"
 msgstr "%{state} · Belegung unbekannt"
 
-#: src/window.cr:344
+#: src/window.cr:411
 msgid "Not mounted · usage unavailable"
 msgstr "Nicht eingehängt · Belegung nicht verfügbar"
 
-#: src/window.cr:346
+#: src/window.cr:413
 msgid "Usage unknown · no measurable filesystems"
 msgstr "Belegung unbekannt · keine auswertbaren Dateisysteme"
 
-#: src/window.cr:350 src/window.cr:395
+#: src/window.cr:417 src/window.cr:462
 msgid "%{size} used (%{percent} %%)"
 msgstr "%{size} belegt (%{percent} %%)"
 
-#: src/window.cr:352
+#: src/window.cr:419
 msgid "At least %{size} used (%{percent} %%)"
 msgstr "Mindestens %{size} belegt (%{percent} %%)"
 
-#: src/window.cr:354 src/window.cr:396
+#: src/window.cr:421 src/window.cr:463
 msgid "%{size} available"
 msgstr "%{size} verfügbar"
 
-#: src/window.cr:355 src/window.cr:398
+#: src/window.cr:422 src/window.cr:465
 msgid "%{size} reserved"
 msgstr "%{size} reserviert"
 
-#: src/window.cr:356
+#: src/window.cr:423
 msgid "%{known}/%{total} measured"
 msgstr "%{known}/%{total} erfasst"
 
-#: src/window.cr:360
+#: src/window.cr:427
 msgid ""
 "Usage is relative to the full drive capacity. Unmounted or multi-device "
 "filesystems are excluded from the total. Unpartitioned space is not "
@@ -172,7 +176,7 @@ msgstr ""
 "geräteübergreifende Dateisysteme sind nicht in der Summe enthalten. "
 "Unpartitionierter Speicher ist kein verfügbarer Dateisystemspeicher."
 
-#: src/window.cr:361
+#: src/window.cr:428
 msgid ""
 "Microsoft reserved partitions have no filesystem and are excluded from usage "
 "totals."
@@ -180,61 +184,153 @@ msgstr ""
 "Microsoft-reservierte Partitionen haben kein Dateisystem und werden nicht in "
 "die Gesamtbelegung eingerechnet."
 
-#: src/window.cr:382
+#: src/window.cr:449
 msgid "Reserved partition · no filesystem"
 msgstr "Reservierte Partition · kein Dateisystem"
 
-#: src/window.cr:386
+#: src/window.cr:453
 msgid "Mount this filesystem to read its disk usage."
 msgstr "Hänge dieses Dateisystem ein, um seine Speicherbelegung auszulesen."
 
-#: src/window.cr:399
+#: src/window.cr:466
 msgid "%{size} filesystem size"
 msgstr "%{size} Dateisystemgröße"
 
-#: src/window.cr:404
+#: src/window.cr:471
 msgid "Usage unavailable"
 msgstr "Belegung nicht verfügbar"
 
-#: src/window.cr:414
+#: src/window.cr:481
 msgid "Not mounted"
 msgstr "Nicht eingehängt"
 
-#: src/window.cr:416
+#: src/window.cr:483
 msgid "Used by %{devices}"
 msgstr "Verwendet von %{devices}"
 
-#: src/window.cr:418
+#: src/window.cr:485
 msgid "Swap (active)"
 msgstr "Swap (aktiv)"
 
-#: src/window.cr:420
+#: src/window.cr:487
 msgid "Encrypted (locked)"
 msgstr "Verschlüsselt (gesperrt)"
 
-#: src/window.cr:427
+#: src/window.cr:494
 msgid "Microsoft reserved (MSR)"
 msgstr "Microsoft-reserviert (MSR)"
 
-#: src/window.cr:428
+#: src/window.cr:495
 msgid "Microsoft basic data"
 msgstr "Microsoft-Datenpartition"
 
-#: src/window.cr:429
+#: src/window.cr:496
 msgid "Windows recovery"
 msgstr "Windows-Wiederherstellung"
 
-#: src/window.cr:430
+#: src/window.cr:497
 msgid "EFI system partition"
 msgstr "EFI-Systempartition"
 
-#: src/window.cr:443
+#: src/window.cr:510
 msgid "The filesystem does not report disk usage."
 msgstr "Das Dateisystem meldet keine Speicherbelegung."
 
-#: src/window.cr:456
+#: src/window.cr:523
 msgid "Could not read filesystem."
 msgstr "Dateisystem konnte nicht gelesen werden."
+
+#: src/window.cr:554
+msgid "Could not open %{app}."
+msgstr "%{app} konnte nicht geöffnet werden."
+
+#: src/window.cr:565 src/window.cr:573
+msgid "Checking for updates…"
+msgstr "Es wird nach Updates gesucht…"
+
+#: src/window.cr:597
+msgid "Version %{version} is available"
+msgstr "Version %{version} ist verfügbar"
+
+#: src/window.cr:598
+msgid "Update…"
+msgstr "Aktualisieren…"
+
+#: src/window.cr:606
+msgid "Disk View is up to date (%{version})."
+msgstr "Disk View ist aktuell (%{version})."
+
+#: src/window.cr:611
+msgid "Could not check for updates: %{reason}"
+msgstr "Es konnte nicht nach Updates gesucht werden: %{reason}"
+
+#: src/window.cr:626
+msgid "Update Available"
+msgstr "Update verfügbar"
+
+#: src/window.cr:642
+msgid "New Version"
+msgstr "Neue Version"
+
+#: src/window.cr:648
+msgid "Package"
+msgstr "Paket"
+
+#: src/window.cr:655
+msgid "What's New"
+msgstr "Neuerungen"
+
+#: src/window.cr:711 src/window.cr:800
+msgid "Later"
+msgstr "Später"
+
+#: src/window.cr:715
+msgid "Download & Install"
+msgstr "Herunterladen & Installieren"
+
+#: src/window.cr:720
+msgid "Restart Now"
+msgstr "Jetzt neu starten"
+
+#: src/window.cr:729
+msgid "Cancelling update…"
+msgstr "Update wird abgebrochen…"
+
+#: src/window.cr:751 src/window.cr:784
+msgid "Downloading update…"
+msgstr "Update wird heruntergeladen…"
+
+#: src/window.cr:753
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#: src/window.cr:785
+msgid "Verifying SHA-256 checksum…"
+msgstr "SHA-256-Prüfsumme wird geprüft…"
+
+#: src/window.cr:786
+msgid "Installing update…"
+msgstr "Update wird installiert…"
+
+#: src/window.cr:809
+msgid "Update installed. Restart Disk View to use version %{version}."
+msgstr "Update installiert. Starte Disk View neu, um Version %{version} zu verwenden."
+
+#: src/window.cr:818
+msgid "Update failed."
+msgstr "Update fehlgeschlagen."
+
+#: src/window.cr:834
+msgid "In-app updates are only available for the AppImage package."
+msgstr "Updates direkt in der App sind nur für das AppImage-Paket verfügbar."
+
+#: src/window.cr:844
+msgid "Open Release Page"
+msgstr "Release-Seite öffnen"
+
+#: src/window.cr:869
+msgid "Could not open release page."
+msgstr "Release-Seite konnte nicht geöffnet werden."
 
 #: src/mount_service.cr:32
 msgid "UDisks2 is unavailable."

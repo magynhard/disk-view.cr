@@ -2,50 +2,54 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Disk View 0.1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/magynhard/disk-view.cr/issues\n"
-"POT-Creation-Date: 2026-11-14 20:37+0100\n"
+"POT-Creation-Date: 2026-12-02 17:57+0100\n"
 "Language: fi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: src/window.cr:26 src/window.cr:33
+#: src/window.cr:68 src/window.cr:75
 msgid "Refresh"
 msgstr "Päivitä"
 
-#: src/window.cr:31
+#: src/window.cr:73
 msgid "Main menu"
 msgstr "Päävalikko"
 
-#: src/window.cr:34
+#: src/window.cr:77
+msgid "Check for Updates"
+msgstr "Tarkista päivitykset"
+
+#: src/window.cr:79
 msgid "About Disk View"
 msgstr "Tietoja – Disk View"
 
-#: src/window.cr:35 src/window.cr:258
+#: src/window.cr:80 src/window.cr:325 src/window.cr:840
 msgid "Close"
 msgstr "Sulje"
 
-#: src/window.cr:46
+#: src/window.cr:91
 msgid "Drives & Partitions"
 msgstr "Asemat ja osiot"
 
-#: src/window.cr:52
+#: src/window.cr:97
 msgid "Size units"
 msgstr "Kokoyksiköt"
 
-#: src/window.cr:55
+#: src/window.cr:100
 msgid "Gibibytes (GiB)"
 msgstr "Gibitavut (GiB)"
 
-#: src/window.cr:57
+#: src/window.cr:102
 msgid "Gigabytes (GB)"
 msgstr "Gigatavut (GB)"
 
-#: src/window.cr:73
+#: src/window.cr:118
 msgid "Used space · refreshes automatically every 15 seconds"
 msgstr "Käytetty tila · päivittyy automaattisesti 15 sekunnin välein"
 
-#: src/window.cr:133
+#: src/window.cr:200
 msgid ""
 "Drives, partitions and disk usage at a glance.\n"
 "Built with Crystal, GTK4 and libadwaita."
@@ -53,69 +57,69 @@ msgstr ""
 "Asemat, osiot ja levyn käyttö yhdellä silmäyksellä.\n"
 "Toteutettu Crystalilla, GTK4:llä ja libadwaitalla."
 
-#: src/window.cr:162
+#: src/window.cr:229
 msgid "Other filesystems / Network"
 msgstr "Muut tiedostojärjestelmät / Verkko"
 
-#: src/window.cr:170
+#: src/window.cr:237
 msgid "%{count} drive"
 msgid_plural "%{count} drives"
 msgstr[0] "%{count} asema"
 msgstr[1] "%{count} asemaa"
 
-#: src/window.cr:170
+#: src/window.cr:237
 msgid "%{drives} · Updated %{time}"
 msgstr "%{drives} · Päivitetty %{time}"
 
-#: src/window.cr:172
+#: src/window.cr:239
 msgid "Could not read drives: %{error}"
 msgstr "Asemia ei voitu lukea: %{error}"
 
-#: src/window.cr:202
+#: src/window.cr:269
 msgid "Reading …"
 msgstr "Luetaan …"
 
-#: src/window.cr:229
+#: src/window.cr:296
 msgid "System filesystems cannot be unmounted here."
 msgstr "Järjestelmän tiedostojärjestelmiä ei voi irrottaa täällä."
 
-#: src/window.cr:231
+#: src/window.cr:298
 msgid "No mountable filesystem"
 msgstr "Ei liitettävää tiedostojärjestelmää"
 
-#: src/window.cr:233
+#: src/window.cr:300
 msgid "Unmount all filesystems"
 msgstr "Irrota kaikki tiedostojärjestelmät"
 
-#: src/window.cr:233
+#: src/window.cr:300
 msgid "Mount all filesystems"
 msgstr "Liitä kaikki tiedostojärjestelmät"
 
-#: src/window.cr:235
+#: src/window.cr:302
 msgid "Unmount filesystem"
 msgstr "Irrota tiedostojärjestelmä"
 
-#: src/window.cr:235
+#: src/window.cr:302
 msgid "Mount filesystem"
 msgstr "Liitä tiedostojärjestelmä"
 
-#: src/window.cr:249
+#: src/window.cr:316
 msgid "Mounting filesystems …"
 msgstr "Liitetään tiedostojärjestelmiä …"
 
-#: src/window.cr:249
+#: src/window.cr:316
 msgid "Unmounting filesystems …"
 msgstr "Irrotetaan tiedostojärjestelmiä …"
 
-#: src/window.cr:255
+#: src/window.cr:322
 msgid "Filesystem operation completed"
 msgstr "Tiedostojärjestelmän toiminto valmistui"
 
-#: src/window.cr:257
+#: src/window.cr:324
 msgid "Filesystem operation failed"
 msgstr "Tiedostojärjestelmän toiminto epäonnistui"
 
-#: src/window.cr:257
+#: src/window.cr:324
 msgid ""
 "The following operations failed:\n"
 "%{errors}"
@@ -123,43 +127,43 @@ msgstr ""
 "Seuraavat toiminnot epäonnistuivat:\n"
 "%{errors}"
 
-#: src/window.cr:317 src/window.cr:358 src/window.cr:397
+#: src/window.cr:384 src/window.cr:425 src/window.cr:464
 msgid "%{size} total"
 msgstr "Yhteensä %{size}"
 
-#: src/window.cr:318 src/window.cr:384
+#: src/window.cr:385 src/window.cr:451
 msgid "%{state} · Usage unknown"
 msgstr "%{state} · Käyttö ei ole tiedossa"
 
-#: src/window.cr:344
+#: src/window.cr:411
 msgid "Not mounted · usage unavailable"
 msgstr "Ei liitetty · käyttötiedot eivät ole saatavilla"
 
-#: src/window.cr:346
+#: src/window.cr:413
 msgid "Usage unknown · no measurable filesystems"
 msgstr "Käyttö ei ole tiedossa · ei mitattavia tiedostojärjestelmiä"
 
-#: src/window.cr:350 src/window.cr:395
+#: src/window.cr:417 src/window.cr:462
 msgid "%{size} used (%{percent} %%)"
 msgstr "Käytössä %{size} (%{percent} %%)"
 
-#: src/window.cr:352
+#: src/window.cr:419
 msgid "At least %{size} used (%{percent} %%)"
 msgstr "Käytössä vähintään %{size} (%{percent} %%)"
 
-#: src/window.cr:354 src/window.cr:396
+#: src/window.cr:421 src/window.cr:463
 msgid "%{size} available"
 msgstr "Saatavilla %{size}"
 
-#: src/window.cr:355 src/window.cr:398
+#: src/window.cr:422 src/window.cr:465
 msgid "%{size} reserved"
 msgstr "Varattu %{size}"
 
-#: src/window.cr:356
+#: src/window.cr:423
 msgid "%{known}/%{total} measured"
 msgstr "Mitattu %{known}/%{total}"
 
-#: src/window.cr:360
+#: src/window.cr:427
 msgid ""
 "Usage is relative to the full drive capacity. Unmounted or multi-device "
 "filesystems are excluded from the total. Unpartitioned space is not "
@@ -169,7 +173,7 @@ msgstr ""
 "laitteen tiedostojärjestelmät jätetään kokonaismäärän ulkopuolelle. "
 "Osioimaton tila ei ole tiedostojärjestelmän käytettävissä olevaa tilaa."
 
-#: src/window.cr:361
+#: src/window.cr:428
 msgid ""
 "Microsoft reserved partitions have no filesystem and are excluded from usage "
 "totals."
@@ -177,61 +181,153 @@ msgstr ""
 "Microsoftin varaamissa osioissa ei ole tiedostojärjestelmää, eikä niitä "
 "lasketa mukaan kokonaiskäyttöön."
 
-#: src/window.cr:382
+#: src/window.cr:449
 msgid "Reserved partition · no filesystem"
 msgstr "Varattu osio · ei tiedostojärjestelmää"
 
-#: src/window.cr:386
+#: src/window.cr:453
 msgid "Mount this filesystem to read its disk usage."
 msgstr "Liitä tämä tiedostojärjestelmä nähdäksesi sen levynkäytön."
 
-#: src/window.cr:399
+#: src/window.cr:466
 msgid "%{size} filesystem size"
 msgstr "Tiedostojärjestelmän koko %{size}"
 
-#: src/window.cr:404
+#: src/window.cr:471
 msgid "Usage unavailable"
 msgstr "Käyttötiedot eivät ole saatavilla"
 
-#: src/window.cr:414
+#: src/window.cr:481
 msgid "Not mounted"
 msgstr "Ei liitetty"
 
-#: src/window.cr:416
+#: src/window.cr:483
 msgid "Used by %{devices}"
 msgstr "Käyttäjä: %{devices}"
 
-#: src/window.cr:418
+#: src/window.cr:485
 msgid "Swap (active)"
 msgstr "Sivutustila (käytössä)"
 
-#: src/window.cr:420
+#: src/window.cr:487
 msgid "Encrypted (locked)"
 msgstr "Salattu (lukittu)"
 
-#: src/window.cr:427
+#: src/window.cr:494
 msgid "Microsoft reserved (MSR)"
 msgstr "Microsoftin varaama (MSR)"
 
-#: src/window.cr:428
+#: src/window.cr:495
 msgid "Microsoft basic data"
 msgstr "Microsoftin perusdata"
 
-#: src/window.cr:429
+#: src/window.cr:496
 msgid "Windows recovery"
 msgstr "Windowsin palautus"
 
-#: src/window.cr:430
+#: src/window.cr:497
 msgid "EFI system partition"
 msgstr "EFI-järjestelmäosio"
 
-#: src/window.cr:443
+#: src/window.cr:510
 msgid "The filesystem does not report disk usage."
 msgstr "Tiedostojärjestelmä ei ilmoita levynkäyttöä."
 
-#: src/window.cr:456
+#: src/window.cr:523
 msgid "Could not read filesystem."
 msgstr "Tiedostojärjestelmää ei voitu lukea."
+
+#: src/window.cr:554
+msgid "Could not open %{app}."
+msgstr "Sovellusta %{app} ei voitu avata."
+
+#: src/window.cr:565 src/window.cr:573
+msgid "Checking for updates…"
+msgstr "Tarkistetaan päivityksiä…"
+
+#: src/window.cr:597
+msgid "Version %{version} is available"
+msgstr "Versio %{version} on saatavilla"
+
+#: src/window.cr:598
+msgid "Update…"
+msgstr "Päivitä…"
+
+#: src/window.cr:606
+msgid "Disk View is up to date (%{version})."
+msgstr "Disk View on ajan tasalla (%{version})."
+
+#: src/window.cr:611
+msgid "Could not check for updates: %{reason}"
+msgstr "Päivityksiä ei voitu tarkistaa: %{reason}"
+
+#: src/window.cr:626
+msgid "Update Available"
+msgstr "Päivitys saatavilla"
+
+#: src/window.cr:642
+msgid "New Version"
+msgstr "Uusi versio"
+
+#: src/window.cr:648
+msgid "Package"
+msgstr "Paketti"
+
+#: src/window.cr:655
+msgid "What's New"
+msgstr "Uutta"
+
+#: src/window.cr:711 src/window.cr:800
+msgid "Later"
+msgstr "Myöhemmin"
+
+#: src/window.cr:715
+msgid "Download & Install"
+msgstr "Lataa ja asenna"
+
+#: src/window.cr:720
+msgid "Restart Now"
+msgstr "Käynnistä uudelleen nyt"
+
+#: src/window.cr:729
+msgid "Cancelling update…"
+msgstr "Peruutetaan päivitystä…"
+
+#: src/window.cr:751 src/window.cr:784
+msgid "Downloading update…"
+msgstr "Ladataan päivitystä…"
+
+#: src/window.cr:753
+msgid "Cancel"
+msgstr "Peruuta"
+
+#: src/window.cr:785
+msgid "Verifying SHA-256 checksum…"
+msgstr "Tarkistetaan SHA-256-tarkistussummaa…"
+
+#: src/window.cr:786
+msgid "Installing update…"
+msgstr "Asennetaan päivitystä…"
+
+#: src/window.cr:809
+msgid "Update installed. Restart Disk View to use version %{version}."
+msgstr "Päivitys asennettu. Käynnistä Disk View uudelleen käyttääksesi versiota %{version}."
+
+#: src/window.cr:818
+msgid "Update failed."
+msgstr "Päivitys epäonnistui."
+
+#: src/window.cr:834
+msgid "In-app updates are only available for the AppImage package."
+msgstr "Sovelluksen sisäiset päivitykset ovat saatavilla vain AppImage-paketille."
+
+#: src/window.cr:844
+msgid "Open Release Page"
+msgstr "Avaa julkaisusivu"
+
+#: src/window.cr:869
+msgid "Could not open release page."
+msgstr "Julkaisusivua ei voitu avata."
 
 #: src/mount_service.cr:32
 msgid "UDisks2 is unavailable."

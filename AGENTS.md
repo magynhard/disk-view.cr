@@ -9,9 +9,18 @@ commit style. Default branch: `master`; application ID: `de.magynhard.DiskView`.
 - `src/disks.cr`: mount parsing, sysfs hierarchy, byte formatting and usage totals.
 - `src/device_metadata.cr`: cached udev identification; do not probe raw devices.
 - `src/platform_paths.cr`: native/Flatpak host-path mapping for disk discovery.
-- `src/window.cr`: native Adwaita UI and asynchronous filesystem usage queries.
+- `src/window.cr`: native Adwaita UI, asynchronous filesystem usage queries, and
+  update banner/dialog.
+- `src/updater.cr` & `src/cli.cr`: runtime detection (`AppImage`, `Flatpak`,
+  `Native`), 24-hour startup update cooldown, GitHub Releases check, SHA-256
+  verified atomic AppImage self-update, host GNOME Software / Discover jump for
+  Flatpak, and non-interactive CLI (`--help`, `--version`, `--check-update`,
+  `--self-update --yes`, `--format=text|json`).
+- `src/subprocess_output.cr`, `src/gtk_runtime.cr`, `src/gtk_async.cr`,
+  `src/version.cr`: GIO child-process I/O, main-thread GTK/GC finalizer runtime,
+  GC-safe `Gtk::UriLauncher` wrapper, and lightweight version reader.
 - `src/preferences.cr`: saved units under the application's XDG config directory.
-- `po/`: ten language catalogs. Keep new UI strings translated in every catalog;
+- `po/`: 44 language catalogs. Keep new UI strings translated in every catalog;
   run `make generate_locales` after changing translatable messages.
 - `shard.yml` is the version source, including the About dialog. Keep the newest
   AppStream release in `data/de.magynhard.DiskView.metainfo.xml` synchronized.
@@ -53,10 +62,12 @@ When the user requests a release:
    title and release notes. Do not merely push a tag or leave the release in draft.
 6. Watch the **release-triggered** `Linux packages` run with
    `gh run watch RUN_ID --exit-status`. The `release-assets` job uploads packages
-   automatically only after both build jobs succeed.
-7. Verify the published release contains the versioned x86_64 `.AppImage` and
-   `.flatpak` files plus a separate `.sha256` for each. Return the release URL and
-   report CI failures or missing assets accurately.
+   automatically after all build jobs succeed, and `flatpak-publish` publishes
+   the signed Flatpak repository and `.flatpakref` when `FLATPAK_PUBLISH_ENABLED`
+   is `'true'`.
+7. Verify the published release contains the versioned x86_64 `.AppImage`,
+   x86_64 and aarch64 `.flatpak` files, plus a separate `.sha256` for each.
+   Return the release URL and report CI failures or missing assets accurately.
 
 Builds and asset uploads are automated; version bumps, changelog entries, commits,
 tags and release publication are not. Ordinary push/PR/manual runs only upload

@@ -4,7 +4,9 @@ require "./metadata"
 require "./disks"
 require "./mount_service"
 require "./styles"
+require "./gtk_runtime"
 require "./window"
+require "./cli"
 
 module DiskView
   # Adwaita's default color scheme follows the system, including live changes.
@@ -26,4 +28,8 @@ module DiskView
   end
 end
 
-exit(DiskView::App.new.run)
+if ARGV.empty?
+  exit(DiskView::GtkRuntime.run(DiskView::App.new))
+else
+  exit(DiskView::CLI.run(ARGV, STDOUT, STDERR))
+end

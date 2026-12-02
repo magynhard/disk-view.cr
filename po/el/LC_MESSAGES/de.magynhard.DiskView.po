@@ -2,50 +2,54 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Disk View 0.1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/magynhard/disk-view.cr/issues\n"
-"POT-Creation-Date: 2026-11-14 20:37+0100\n"
+"POT-Creation-Date: 2026-12-02 17:57+0100\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: src/window.cr:26 src/window.cr:33
+#: src/window.cr:68 src/window.cr:75
 msgid "Refresh"
 msgstr "Ανανέωση"
 
-#: src/window.cr:31
+#: src/window.cr:73
 msgid "Main menu"
 msgstr "Κύριο μενού"
 
-#: src/window.cr:34
+#: src/window.cr:77
+msgid "Check for Updates"
+msgstr "Έλεγχος για ενημερώσεις"
+
+#: src/window.cr:79
 msgid "About Disk View"
 msgstr "Σχετικά με το Disk View"
 
-#: src/window.cr:35 src/window.cr:258
+#: src/window.cr:80 src/window.cr:325 src/window.cr:840
 msgid "Close"
 msgstr "Κλείσιμο"
 
-#: src/window.cr:46
+#: src/window.cr:91
 msgid "Drives & Partitions"
 msgstr "Δίσκοι και κατατμήσεις"
 
-#: src/window.cr:52
+#: src/window.cr:97
 msgid "Size units"
 msgstr "Μονάδες μεγέθους"
 
-#: src/window.cr:55
+#: src/window.cr:100
 msgid "Gibibytes (GiB)"
 msgstr "Γιβιμπάιτ (GiB)"
 
-#: src/window.cr:57
+#: src/window.cr:102
 msgid "Gigabytes (GB)"
 msgstr "Γιγαμπάιτ (GB)"
 
-#: src/window.cr:73
+#: src/window.cr:118
 msgid "Used space · refreshes automatically every 15 seconds"
 msgstr "Χρησιμοποιημένος χώρος · αυτόματη ανανέωση κάθε 15 δευτερόλεπτα"
 
-#: src/window.cr:133
+#: src/window.cr:200
 msgid ""
 "Drives, partitions and disk usage at a glance.\n"
 "Built with Crystal, GTK4 and libadwaita."
@@ -53,70 +57,70 @@ msgstr ""
 "Δίσκοι, κατατμήσεις και χρήση δίσκου με μια ματιά.\n"
 "Δημιουργήθηκε με Crystal, GTK4 και libadwaita."
 
-#: src/window.cr:162
+#: src/window.cr:229
 msgid "Other filesystems / Network"
 msgstr "Άλλα συστήματα αρχείων / Δίκτυο"
 
-#: src/window.cr:170
+#: src/window.cr:237
 msgid "%{count} drive"
 msgid_plural "%{count} drives"
 msgstr[0] "%{count} δίσκος"
 msgstr[1] "%{count} δίσκοι"
 
-#: src/window.cr:170
+#: src/window.cr:237
 msgid "%{drives} · Updated %{time}"
 msgstr "%{drives} · Ενημέρωση: %{time}"
 
-#: src/window.cr:172
+#: src/window.cr:239
 msgid "Could not read drives: %{error}"
 msgstr "Δεν ήταν δυνατή η ανάγνωση των δίσκων: %{error}"
 
-#: src/window.cr:202
+#: src/window.cr:269
 msgid "Reading …"
 msgstr "Ανάγνωση …"
 
-#: src/window.cr:229
+#: src/window.cr:296
 msgid "System filesystems cannot be unmounted here."
 msgstr ""
 "Δεν είναι δυνατή η αποπροσάρτηση συστημάτων αρχείων του συστήματος από εδώ."
 
-#: src/window.cr:231
+#: src/window.cr:298
 msgid "No mountable filesystem"
 msgstr "Δεν υπάρχει σύστημα αρχείων προς προσάρτηση"
 
-#: src/window.cr:233
+#: src/window.cr:300
 msgid "Unmount all filesystems"
 msgstr "Αποπροσάρτηση όλων των συστημάτων αρχείων"
 
-#: src/window.cr:233
+#: src/window.cr:300
 msgid "Mount all filesystems"
 msgstr "Προσάρτηση όλων των συστημάτων αρχείων"
 
-#: src/window.cr:235
+#: src/window.cr:302
 msgid "Unmount filesystem"
 msgstr "Αποπροσάρτηση συστήματος αρχείων"
 
-#: src/window.cr:235
+#: src/window.cr:302
 msgid "Mount filesystem"
 msgstr "Προσάρτηση συστήματος αρχείων"
 
-#: src/window.cr:249
+#: src/window.cr:316
 msgid "Mounting filesystems …"
 msgstr "Προσάρτηση συστημάτων αρχείων …"
 
-#: src/window.cr:249
+#: src/window.cr:316
 msgid "Unmounting filesystems …"
 msgstr "Αποπροσάρτηση συστημάτων αρχείων …"
 
-#: src/window.cr:255
+#: src/window.cr:322
 msgid "Filesystem operation completed"
 msgstr "Η λειτουργία συστήματος αρχείων ολοκληρώθηκε"
 
-#: src/window.cr:257
+#: src/window.cr:324
 msgid "Filesystem operation failed"
 msgstr "Η λειτουργία συστήματος αρχείων απέτυχε"
 
-#: src/window.cr:257
+#: src/window.cr:324
 msgid ""
 "The following operations failed:\n"
 "%{errors}"
@@ -124,43 +128,43 @@ msgstr ""
 "Οι παρακάτω λειτουργίες απέτυχαν:\n"
 "%{errors}"
 
-#: src/window.cr:317 src/window.cr:358 src/window.cr:397
+#: src/window.cr:384 src/window.cr:425 src/window.cr:464
 msgid "%{size} total"
 msgstr "%{size} συνολικά"
 
-#: src/window.cr:318 src/window.cr:384
+#: src/window.cr:385 src/window.cr:451
 msgid "%{state} · Usage unknown"
 msgstr "%{state} · Άγνωστη χρήση"
 
-#: src/window.cr:344
+#: src/window.cr:411
 msgid "Not mounted · usage unavailable"
 msgstr "Δεν έχει προσαρτηθεί · η χρήση δεν είναι διαθέσιμη"
 
-#: src/window.cr:346
+#: src/window.cr:413
 msgid "Usage unknown · no measurable filesystems"
 msgstr "Άγνωστη χρήση · δεν υπάρχουν μετρήσιμα συστήματα αρχείων"
 
-#: src/window.cr:350 src/window.cr:395
+#: src/window.cr:417 src/window.cr:462
 msgid "%{size} used (%{percent} %%)"
 msgstr "%{size} χρησιμοποιούνται (%{percent} %%)"
 
-#: src/window.cr:352
+#: src/window.cr:419
 msgid "At least %{size} used (%{percent} %%)"
 msgstr "Τουλάχιστον %{size} χρησιμοποιούνται (%{percent} %%)"
 
-#: src/window.cr:354 src/window.cr:396
+#: src/window.cr:421 src/window.cr:463
 msgid "%{size} available"
 msgstr "%{size} διαθέσιμα"
 
-#: src/window.cr:355 src/window.cr:398
+#: src/window.cr:422 src/window.cr:465
 msgid "%{size} reserved"
 msgstr "%{size} δεσμευμένα"
 
-#: src/window.cr:356
+#: src/window.cr:423
 msgid "%{known}/%{total} measured"
 msgstr "%{known}/%{total} μετρήθηκαν"
 
-#: src/window.cr:360
+#: src/window.cr:427
 msgid ""
 "Usage is relative to the full drive capacity. Unmounted or multi-device "
 "filesystems are excluded from the total. Unpartitioned space is not "
@@ -171,7 +175,7 @@ msgstr ""
 "περιλαμβάνονται στο σύνολο. Ο χώρος χωρίς κατάτμηση δεν είναι διαθέσιμος "
 "χώρος συστήματος αρχείων."
 
-#: src/window.cr:361
+#: src/window.cr:428
 msgid ""
 "Microsoft reserved partitions have no filesystem and are excluded from usage "
 "totals."
@@ -179,61 +183,153 @@ msgstr ""
 "Οι δεσμευμένες κατατμήσεις Microsoft δεν έχουν σύστημα αρχείων και δεν "
 "περιλαμβάνονται στη συνολική χρήση."
 
-#: src/window.cr:382
+#: src/window.cr:449
 msgid "Reserved partition · no filesystem"
 msgstr "Δεσμευμένη κατάτμηση · χωρίς σύστημα αρχείων"
 
-#: src/window.cr:386
+#: src/window.cr:453
 msgid "Mount this filesystem to read its disk usage."
 msgstr "Προσαρτήστε αυτό το σύστημα αρχείων για να δείτε τη χρήση του δίσκου."
 
-#: src/window.cr:399
+#: src/window.cr:466
 msgid "%{size} filesystem size"
 msgstr "Μέγεθος συστήματος αρχείων: %{size}"
 
-#: src/window.cr:404
+#: src/window.cr:471
 msgid "Usage unavailable"
 msgstr "Η χρήση δεν είναι διαθέσιμη"
 
-#: src/window.cr:414
+#: src/window.cr:481
 msgid "Not mounted"
 msgstr "Δεν έχει προσαρτηθεί"
 
-#: src/window.cr:416
+#: src/window.cr:483
 msgid "Used by %{devices}"
 msgstr "Χρησιμοποιείται από: %{devices}"
 
-#: src/window.cr:418
+#: src/window.cr:485
 msgid "Swap (active)"
 msgstr "Χώρος ανταλλαγής (ενεργός)"
 
-#: src/window.cr:420
+#: src/window.cr:487
 msgid "Encrypted (locked)"
 msgstr "Κρυπτογραφημένο (κλειδωμένο)"
 
-#: src/window.cr:427
+#: src/window.cr:494
 msgid "Microsoft reserved (MSR)"
 msgstr "Δεσμευμένη κατάτμηση Microsoft (MSR)"
 
-#: src/window.cr:428
+#: src/window.cr:495
 msgid "Microsoft basic data"
 msgstr "Βασικά δεδομένα Microsoft"
 
-#: src/window.cr:429
+#: src/window.cr:496
 msgid "Windows recovery"
 msgstr "Αποκατάσταση Windows"
 
-#: src/window.cr:430
+#: src/window.cr:497
 msgid "EFI system partition"
 msgstr "Κατάτμηση συστήματος EFI"
 
-#: src/window.cr:443
+#: src/window.cr:510
 msgid "The filesystem does not report disk usage."
 msgstr "Το σύστημα αρχείων δεν αναφέρει τη χρήση του δίσκου."
 
-#: src/window.cr:456
+#: src/window.cr:523
 msgid "Could not read filesystem."
 msgstr "Δεν ήταν δυνατή η ανάγνωση του συστήματος αρχείων."
+
+#: src/window.cr:554
+msgid "Could not open %{app}."
+msgstr "Δεν ήταν δυνατό το άνοιγμα του %{app}."
+
+#: src/window.cr:565 src/window.cr:573
+msgid "Checking for updates…"
+msgstr "Έλεγχος για ενημερώσεις…"
+
+#: src/window.cr:597
+msgid "Version %{version} is available"
+msgstr "Η έκδοση %{version} είναι διαθέσιμη"
+
+#: src/window.cr:598
+msgid "Update…"
+msgstr "Ενημέρωση…"
+
+#: src/window.cr:606
+msgid "Disk View is up to date (%{version})."
+msgstr "Το Disk View είναι ενημερωμένο (%{version})."
+
+#: src/window.cr:611
+msgid "Could not check for updates: %{reason}"
+msgstr "Δεν ήταν δυνατός ο έλεγχος για ενημερώσεις: %{reason}"
+
+#: src/window.cr:626
+msgid "Update Available"
+msgstr "Διαθέσιμη ενημέρωση"
+
+#: src/window.cr:642
+msgid "New Version"
+msgstr "Νέα έκδοση"
+
+#: src/window.cr:648
+msgid "Package"
+msgstr "Πακέτο"
+
+#: src/window.cr:655
+msgid "What's New"
+msgstr "Τι νέο υπάρχει"
+
+#: src/window.cr:711 src/window.cr:800
+msgid "Later"
+msgstr "Αργότερα"
+
+#: src/window.cr:715
+msgid "Download & Install"
+msgstr "Λήψη και εγκατάσταση"
+
+#: src/window.cr:720
+msgid "Restart Now"
+msgstr "Επανεκκίνηση τώρα"
+
+#: src/window.cr:729
+msgid "Cancelling update…"
+msgstr "Ακύρωση ενημέρωσης…"
+
+#: src/window.cr:751 src/window.cr:784
+msgid "Downloading update…"
+msgstr "Λήψη ενημέρωσης…"
+
+#: src/window.cr:753
+msgid "Cancel"
+msgstr "Ακύρωση"
+
+#: src/window.cr:785
+msgid "Verifying SHA-256 checksum…"
+msgstr "Επαλήθευση αθροίσματος ελέγχου SHA-256…"
+
+#: src/window.cr:786
+msgid "Installing update…"
+msgstr "Εγκατάσταση ενημέρωσης…"
+
+#: src/window.cr:809
+msgid "Update installed. Restart Disk View to use version %{version}."
+msgstr "Η ενημέρωση εγκαταστάθηκε. Επανεκκινήστε το Disk View για να χρησιμοποιήσετε την έκδοση %{version}."
+
+#: src/window.cr:818
+msgid "Update failed."
+msgstr "Η ενημέρωση απέτυχε."
+
+#: src/window.cr:834
+msgid "In-app updates are only available for the AppImage package."
+msgstr "Οι ενημερώσεις εντός της εφαρμογής είναι διαθέσιμες μόνο για το πακέτο AppImage."
+
+#: src/window.cr:844
+msgid "Open Release Page"
+msgstr "Άνοιγμα σελίδας έκδοσης"
+
+#: src/window.cr:869
+msgid "Could not open release page."
+msgstr "Δεν ήταν δυνατό το άνοιγμα της σελίδας έκδοσης."
 
 #: src/mount_service.cr:32
 msgid "UDisks2 is unavailable."

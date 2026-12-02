@@ -2,50 +2,54 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Disk View 0.1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/magynhard/disk-view.cr/issues\n"
-"POT-Creation-Date: 2026-11-14 20:37+0100\n"
+"POT-Creation-Date: 2026-12-02 17:57+0100\n"
 "Language: id\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: src/window.cr:26 src/window.cr:33
+#: src/window.cr:68 src/window.cr:75
 msgid "Refresh"
 msgstr "Segarkan"
 
-#: src/window.cr:31
+#: src/window.cr:73
 msgid "Main menu"
 msgstr "Menu utama"
 
-#: src/window.cr:34
+#: src/window.cr:77
+msgid "Check for Updates"
+msgstr "Periksa Pembaruan"
+
+#: src/window.cr:79
 msgid "About Disk View"
 msgstr "Tentang Disk View"
 
-#: src/window.cr:35 src/window.cr:258
+#: src/window.cr:80 src/window.cr:325 src/window.cr:840
 msgid "Close"
 msgstr "Tutup"
 
-#: src/window.cr:46
+#: src/window.cr:91
 msgid "Drives & Partitions"
 msgstr "Drive dan Partisi"
 
-#: src/window.cr:52
+#: src/window.cr:97
 msgid "Size units"
 msgstr "Satuan ukuran"
 
-#: src/window.cr:55
+#: src/window.cr:100
 msgid "Gibibytes (GiB)"
 msgstr "Gibibita (GiB)"
 
-#: src/window.cr:57
+#: src/window.cr:102
 msgid "Gigabytes (GB)"
 msgstr "Gigabita (GB)"
 
-#: src/window.cr:73
+#: src/window.cr:118
 msgid "Used space · refreshes automatically every 15 seconds"
 msgstr "Ruang terpakai · diperbarui otomatis setiap 15 detik"
 
-#: src/window.cr:133
+#: src/window.cr:200
 msgid ""
 "Drives, partitions and disk usage at a glance.\n"
 "Built with Crystal, GTK4 and libadwaita."
@@ -53,68 +57,68 @@ msgstr ""
 "Ringkasan drive, partisi, dan penggunaan disk.\n"
 "Dibuat dengan Crystal, GTK4, dan libadwaita."
 
-#: src/window.cr:162
+#: src/window.cr:229
 msgid "Other filesystems / Network"
 msgstr "Sistem berkas lain / Jaringan"
 
-#: src/window.cr:170
+#: src/window.cr:237
 msgid "%{count} drive"
 msgid_plural "%{count} drives"
 msgstr[0] "%{count} drive"
 
-#: src/window.cr:170
+#: src/window.cr:237
 msgid "%{drives} · Updated %{time}"
 msgstr "%{drives} · Diperbarui %{time}"
 
-#: src/window.cr:172
+#: src/window.cr:239
 msgid "Could not read drives: %{error}"
 msgstr "Tidak dapat membaca drive: %{error}"
 
-#: src/window.cr:202
+#: src/window.cr:269
 msgid "Reading …"
 msgstr "Membaca …"
 
-#: src/window.cr:229
+#: src/window.cr:296
 msgid "System filesystems cannot be unmounted here."
 msgstr "Sistem berkas sistem tidak dapat dilepas di sini."
 
-#: src/window.cr:231
+#: src/window.cr:298
 msgid "No mountable filesystem"
 msgstr "Tidak ada sistem berkas yang dapat dipasang"
 
-#: src/window.cr:233
+#: src/window.cr:300
 msgid "Unmount all filesystems"
 msgstr "Lepas semua sistem berkas"
 
-#: src/window.cr:233
+#: src/window.cr:300
 msgid "Mount all filesystems"
 msgstr "Pasang semua sistem berkas"
 
-#: src/window.cr:235
+#: src/window.cr:302
 msgid "Unmount filesystem"
 msgstr "Lepas sistem berkas"
 
-#: src/window.cr:235
+#: src/window.cr:302
 msgid "Mount filesystem"
 msgstr "Pasang sistem berkas"
 
-#: src/window.cr:249
+#: src/window.cr:316
 msgid "Mounting filesystems …"
 msgstr "Memasang sistem berkas …"
 
-#: src/window.cr:249
+#: src/window.cr:316
 msgid "Unmounting filesystems …"
 msgstr "Melepas sistem berkas …"
 
-#: src/window.cr:255
+#: src/window.cr:322
 msgid "Filesystem operation completed"
 msgstr "Operasi sistem berkas selesai"
 
-#: src/window.cr:257
+#: src/window.cr:324
 msgid "Filesystem operation failed"
 msgstr "Operasi sistem berkas gagal"
 
-#: src/window.cr:257
+#: src/window.cr:324
 msgid ""
 "The following operations failed:\n"
 "%{errors}"
@@ -122,43 +126,43 @@ msgstr ""
 "Operasi berikut gagal:\n"
 "%{errors}"
 
-#: src/window.cr:317 src/window.cr:358 src/window.cr:397
+#: src/window.cr:384 src/window.cr:425 src/window.cr:464
 msgid "%{size} total"
 msgstr "Total %{size}"
 
-#: src/window.cr:318 src/window.cr:384
+#: src/window.cr:385 src/window.cr:451
 msgid "%{state} · Usage unknown"
 msgstr "%{state} · Penggunaan tidak diketahui"
 
-#: src/window.cr:344
+#: src/window.cr:411
 msgid "Not mounted · usage unavailable"
 msgstr "Belum dipasang · penggunaan tidak tersedia"
 
-#: src/window.cr:346
+#: src/window.cr:413
 msgid "Usage unknown · no measurable filesystems"
 msgstr "Penggunaan tidak diketahui · tidak ada sistem berkas yang dapat diukur"
 
-#: src/window.cr:350 src/window.cr:395
+#: src/window.cr:417 src/window.cr:462
 msgid "%{size} used (%{percent} %%)"
 msgstr "%{size} terpakai (%{percent} %%)"
 
-#: src/window.cr:352
+#: src/window.cr:419
 msgid "At least %{size} used (%{percent} %%)"
 msgstr "Setidaknya %{size} terpakai (%{percent} %%)"
 
-#: src/window.cr:354 src/window.cr:396
+#: src/window.cr:421 src/window.cr:463
 msgid "%{size} available"
 msgstr "%{size} tersedia"
 
-#: src/window.cr:355 src/window.cr:398
+#: src/window.cr:422 src/window.cr:465
 msgid "%{size} reserved"
 msgstr "%{size} dicadangkan"
 
-#: src/window.cr:356
+#: src/window.cr:423
 msgid "%{known}/%{total} measured"
 msgstr "%{known}/%{total} terukur"
 
-#: src/window.cr:360
+#: src/window.cr:427
 msgid ""
 "Usage is relative to the full drive capacity. Unmounted or multi-device "
 "filesystems are excluded from the total. Unpartitioned space is not "
@@ -168,7 +172,7 @@ msgstr ""
 "dipasang atau mencakup beberapa perangkat tidak termasuk dalam total. Ruang "
 "yang belum dipartisi bukan ruang sistem berkas yang tersedia."
 
-#: src/window.cr:361
+#: src/window.cr:428
 msgid ""
 "Microsoft reserved partitions have no filesystem and are excluded from usage "
 "totals."
@@ -176,61 +180,153 @@ msgstr ""
 "Partisi yang dicadangkan Microsoft tidak memiliki sistem berkas dan tidak "
 "termasuk dalam total penggunaan."
 
-#: src/window.cr:382
+#: src/window.cr:449
 msgid "Reserved partition · no filesystem"
 msgstr "Partisi cadangan · tidak ada sistem berkas"
 
-#: src/window.cr:386
+#: src/window.cr:453
 msgid "Mount this filesystem to read its disk usage."
 msgstr "Pasang sistem berkas ini untuk melihat penggunaan disknya."
 
-#: src/window.cr:399
+#: src/window.cr:466
 msgid "%{size} filesystem size"
 msgstr "Ukuran sistem berkas: %{size}"
 
-#: src/window.cr:404
+#: src/window.cr:471
 msgid "Usage unavailable"
 msgstr "Penggunaan tidak tersedia"
 
-#: src/window.cr:414
+#: src/window.cr:481
 msgid "Not mounted"
 msgstr "Belum dipasang"
 
-#: src/window.cr:416
+#: src/window.cr:483
 msgid "Used by %{devices}"
 msgstr "Digunakan oleh %{devices}"
 
-#: src/window.cr:418
+#: src/window.cr:485
 msgid "Swap (active)"
 msgstr "Ruang swap (aktif)"
 
-#: src/window.cr:420
+#: src/window.cr:487
 msgid "Encrypted (locked)"
 msgstr "Terenkripsi (terkunci)"
 
-#: src/window.cr:427
+#: src/window.cr:494
 msgid "Microsoft reserved (MSR)"
 msgstr "Dicadangkan Microsoft (MSR)"
 
-#: src/window.cr:428
+#: src/window.cr:495
 msgid "Microsoft basic data"
 msgstr "Data dasar Microsoft"
 
-#: src/window.cr:429
+#: src/window.cr:496
 msgid "Windows recovery"
 msgstr "Pemulihan Windows"
 
-#: src/window.cr:430
+#: src/window.cr:497
 msgid "EFI system partition"
 msgstr "Partisi sistem EFI"
 
-#: src/window.cr:443
+#: src/window.cr:510
 msgid "The filesystem does not report disk usage."
 msgstr "Sistem berkas tidak melaporkan penggunaan disk."
 
-#: src/window.cr:456
+#: src/window.cr:523
 msgid "Could not read filesystem."
 msgstr "Tidak dapat membaca sistem berkas."
+
+#: src/window.cr:554
+msgid "Could not open %{app}."
+msgstr "Tidak dapat membuka %{app}."
+
+#: src/window.cr:565 src/window.cr:573
+msgid "Checking for updates…"
+msgstr "Memeriksa pembaruan…"
+
+#: src/window.cr:597
+msgid "Version %{version} is available"
+msgstr "Versi %{version} tersedia"
+
+#: src/window.cr:598
+msgid "Update…"
+msgstr "Perbarui…"
+
+#: src/window.cr:606
+msgid "Disk View is up to date (%{version})."
+msgstr "Disk View sudah versi terbaru (%{version})."
+
+#: src/window.cr:611
+msgid "Could not check for updates: %{reason}"
+msgstr "Tidak dapat memeriksa pembaruan: %{reason}"
+
+#: src/window.cr:626
+msgid "Update Available"
+msgstr "Pembaruan Tersedia"
+
+#: src/window.cr:642
+msgid "New Version"
+msgstr "Versi Baru"
+
+#: src/window.cr:648
+msgid "Package"
+msgstr "Paket"
+
+#: src/window.cr:655
+msgid "What's New"
+msgstr "Yang Baru"
+
+#: src/window.cr:711 src/window.cr:800
+msgid "Later"
+msgstr "Nanti"
+
+#: src/window.cr:715
+msgid "Download & Install"
+msgstr "Unduh & Pasang"
+
+#: src/window.cr:720
+msgid "Restart Now"
+msgstr "Mulai Ulang Sekarang"
+
+#: src/window.cr:729
+msgid "Cancelling update…"
+msgstr "Membatalkan pembaruan…"
+
+#: src/window.cr:751 src/window.cr:784
+msgid "Downloading update…"
+msgstr "Mengunduh pembaruan…"
+
+#: src/window.cr:753
+msgid "Cancel"
+msgstr "Batal"
+
+#: src/window.cr:785
+msgid "Verifying SHA-256 checksum…"
+msgstr "Memverifikasi checksum SHA-256…"
+
+#: src/window.cr:786
+msgid "Installing update…"
+msgstr "Memasang pembaruan…"
+
+#: src/window.cr:809
+msgid "Update installed. Restart Disk View to use version %{version}."
+msgstr "Pembaruan terpasang. Mulai ulang Disk View untuk menggunakan versi %{version}."
+
+#: src/window.cr:818
+msgid "Update failed."
+msgstr "Pembaruan gagal."
+
+#: src/window.cr:834
+msgid "In-app updates are only available for the AppImage package."
+msgstr "Pembaruan dalam aplikasi hanya tersedia untuk paket AppImage."
+
+#: src/window.cr:844
+msgid "Open Release Page"
+msgstr "Buka Halaman Rilis"
+
+#: src/window.cr:869
+msgid "Could not open release page."
+msgstr "Tidak dapat membuka halaman rilis."
 
 #: src/mount_service.cr:32
 msgid "UDisks2 is unavailable."

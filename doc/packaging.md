@@ -91,14 +91,17 @@ export directory**, for example on a volume with more free space.
   libudev. No direct probing of raw block devices is performed.
 - System-bus access only to `org.freedesktop.UDisks2`: explicit mount/unmount
   requests using normal polkit authorization.
+- Session-bus access to `org.freedesktop.Flatpak`: optional host launch of
+  GNOME Software or Discover from the **Check for Updates** menu item.
 
 The application receives read access to the host filesystem. It uses that
 access for metadata/statistics, not directory-content scanning. Mount controls
 can change the host's mount state through UDisks2; read-only filesystem grants
 do not make these explicit D-Bus operations read-only. The manifest does not
-request `--share=network`, host-command execution, `--socket=system-bus` or
-`--device=all`. The host-root grant is nevertheless broad read access and needs
-to be reviewed as such, rather than described as a tightly isolated sandbox.
+request `--share=network`, `--socket=system-bus` or `--device=all`. The
+host-root and `org.freedesktop.Flatpak` grants are nevertheless broad host
+permissions and need to be reviewed as such, rather than described as a tightly
+isolated sandbox.
 
 Displayed mount paths remain host paths. Only filesystem I/O is translated into
 the host-root mapping. Mount points are read from the kernel's host mount table;
@@ -132,10 +135,13 @@ Before publishing a new version:
    must match `shard.yml`.
 6. Publish a GitHub release for that tag. **A push, a tag or a draft release alone
    does not trigger the release upload.** The `release: published` event builds
-   the packages again and runs the `release-assets` upload job after both succeed.
-7. Wait for this release-triggered workflow to succeed and verify all four assets:
-   `Disk_View-VERSION-x86_64.AppImage`, its `.sha256`,
-   `Disk_View-VERSION-x86_64.flatpak` and its `.sha256`.
+   the packages again, runs `release-assets` after the package builds succeed,
+   and runs `flatpak-publish` (signed multi-arch OSTree repository +
+   `de.magynhard.DiskView.flatpakref`) for non-prerelease releases when
+   `FLATPAK_PUBLISH_ENABLED == 'true'`.
+7. Wait for this release-triggered workflow to succeed and verify all six assets:
+   `Disk_View-VERSION-x86_64.AppImage`, `Disk_View-VERSION-x86_64.flatpak`,
+   `Disk_View-VERSION-aarch64.flatpak`, and a separate `.sha256` for each.
 
 For example, after the source commit is pushed and its package jobs are green:
 

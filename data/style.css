@@ -8,3 +8,18 @@ progressbar.disk-usage-critical > trough > progress {
 progressbar.disk-usage-critical > trough {
   background-color: alpha(@error_bg_color, 0.15);
 }
+
+.update-notes-view {
+  font-family: monospace;
+  font-size: 0.9em;
+  padding: 10px;
+  border-radius: 8px;
+  background-color: alpha(currentColor, 0.05);
+}
+
+.update-error-card {
+  padding: 10px 14px;
+  border-radius: 8px;
+  background-color: alpha(@error_color, 0.12);
+  border: 1px solid alpha(@error_color, 0.35);
+}

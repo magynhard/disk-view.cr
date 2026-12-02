@@ -67,12 +67,39 @@ usage display work without UDisks2.
 
 ## Install
 
-Download the Linux x86_64 AppImage or standalone Flatpak bundle from
-[GitHub Releases](https://github.com/magynhard/disk-view.cr/releases). Both include
-all ten application languages and have separate SHA-256 files.
+### Install Flatpak from the signed repository
+
+Available for x86_64 and ARM64. Both methods below let you receive updates
+through a compatible software manager or `flatpak update`, without downloading
+each release manually.
+
+The Flatpak requires Flatpak 1.17 or newer and the GNOME 51 runtime from Flathub.
+After installation, open **Disk View** from your applications menu.
+
+#### Using a software manager
+
+1. Right-click the [Disk View `.flatpakref` link](https://flatpak.magynhard.de/disk-view/de.magynhard.DiskView.flatpakref)
+   and choose **Save Link As…**.
+2. Double-click the saved file in your file manager and select **Install**.
+   You need a software manager with Flatpak support, such as GNOME Software
+   with its Flatpak plugin.
+
+#### Using the terminal
+
+```sh
+flatpak install --user --from https://flatpak.magynhard.de/disk-view/de.magynhard.DiskView.flatpakref
+```
+
+### Install standalone packages
+
+Download the Linux x86_64 AppImage or standalone x86_64 / ARM64 Flatpak bundle from
+[GitHub Releases](https://github.com/magynhard/disk-view.cr/releases). All packages
+include all 44 application languages and have separate SHA-256 files.
 
 The AppImage bundles GTK4, libadwaita and the other application libraries. It
-requires glibc 2.39 or newer. Make the downloaded file executable and run it:
+requires glibc 2.39 or newer and supports built-in in-place updates (with SHA-256
+verification) from the main menu or via `--self-update --yes`. Make the downloaded
+file executable and run it:
 
 ```sh
 chmod +x Disk_View-VERSION-x86_64.AppImage
@@ -82,8 +109,8 @@ chmod +x Disk_View-VERSION-x86_64.AppImage
 Replace `VERSION` with the downloaded version. If FUSE is unavailable, append
 `--appimage-extract-and-run` to the run command.
 
-The Flatpak bundle requires Flatpak 1.17 or newer and the GNOME Platform 51
-runtime. Install and run it with:
+The standalone Flatpak bundle requires Flatpak 1.17 or newer and the GNOME Platform 51
+runtime (it does not receive automatic updates from the signed repository):
 
 ```sh
 flatpak remote-add --user --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
@@ -96,8 +123,22 @@ For building and installing from source, see [Contributing](CONTRIBUTING.md).
 
 ## Usage
 
-Use the header-bar menu for **About Disk View**, refresh and close. Keyboard
-shortcuts: `Ctrl+R` to refresh, `F1` for About, and `Ctrl+W` to close.
+Use the header-bar menu for **Refresh**, **Check for Updates**, **About Disk View**
+and **Close**. In AppImage builds, Disk View checks GitHub Releases automatically
+at most once every 24 hours and can download, SHA-256-verify and replace itself in
+place. In Flatpak builds, **Check for Updates** opens GNOME Software or Discover on
+Disk View's page when available. Keyboard shortcuts: `Ctrl+R` to refresh, `F1` for
+About, and `Ctrl+W` to close.
+
+Command-line options:
+
+```sh
+disk-view --help
+disk-view --version
+disk-view --check-update
+disk-view --check-update --format=json
+disk-view --self-update --yes
+```
 
 The GiB/GB buttons next to the content heading select the size units. The choice
 is stored in `$XDG_CONFIG_HOME/disk-view/size-unit`, or
