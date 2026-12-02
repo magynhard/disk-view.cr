@@ -5,6 +5,8 @@ bin
 build
 dist
 .flatpak-builder
+.env
+.env.*
 **/*.mo
 **/*.gresource
 **/__pycache__

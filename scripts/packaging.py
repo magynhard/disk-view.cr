@@ -106,7 +106,7 @@ def flatpak_manifest(destination):
     snapshot = destination / "source"
     if snapshot.exists():
         shutil.rmtree(snapshot)
-    shutil.copytree(ROOT, snapshot, ignore=shutil.ignore_patterns(".git", ".idea", "lib", "bin", "build", "dist", ".flatpak-builder", "*.mo", "*.gresource", "__pycache__"))
+    shutil.copytree(ROOT, snapshot, ignore=shutil.ignore_patterns(".git", ".idea", "lib", "bin", "build", "dist", ".flatpak-builder", ".env", ".env.*", "*.mo", "*.gresource", "__pycache__"))
     sources = [{"type": "dir", "path": str(snapshot)}]
     for architecture in ("x86_64", "aarch64"):
         sources.append({"type": "archive", **PINS["crystal"][architecture], "dest": "crystal", "strip-components": 2, "only-arches": [architecture]})
@@ -121,7 +121,7 @@ def flatpak_manifest(destination):
         "appstream-compose": False,
         "command": "disk-view",
         "x-local-development-only": "AI-assisted local packaging; NOT a Flathub submission manifest. See doc/packaging.md.",
-        "finish-args": ["--require-version=1.17.0", "--socket=wayland", "--socket=fallback-x11", "--share=ipc", "--device=dri", "--filesystem=host-root:ro", "--filesystem=/run/udev:ro", "--system-talk-name=org.freedesktop.UDisks2"],
+        "finish-args": ["--require-version=1.17.0", "--socket=wayland", "--socket=fallback-x11", "--share=ipc", "--device=dri", "--filesystem=host-root:ro", "--filesystem=/run/udev:ro", "--talk-name=org.freedesktop.Flatpak", "--system-talk-name=org.freedesktop.UDisks2"],
         "cleanup": ["/include", "/lib/pkgconfig", "/lib/*.la", "/share/man", "/share/doc"],
         "modules": [
             {"name": "bdw-gc", "buildsystem": "autotools", "config-opts": ["--disable-static"], "post-install": [f"install -Dm644 README.QUICK /app/share/licenses/{APP_ID}/bdw-gc/README.QUICK"], "sources": [{"type": "archive", **PINS["gc"]}]},

@@ -7,4 +7,6 @@
 /build/
 /dist/
 /.flatpak-builder/
+.env
+.env.*
 __pycache__/
