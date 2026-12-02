@@ -13,6 +13,6 @@ targets:
 
 dependencies:
   gettext:
-    git: https://codeberg.org/GeopJr/gettext.cr.git
+    github: GeopJr/gettext.cr
   libadwaita:
     github: hugopl/libadwaita.cr

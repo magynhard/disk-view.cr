@@ -29,7 +29,7 @@
   "shards": {
     "gettext": {
       "version": "1.0.0",
-      "url": "https://codeberg.org/geopjr/gettext.cr.git",
+      "url": "https://github.com/GeopJr/gettext.cr.git",
       "commit": "9374e7f42622bc917c42d5ff40488ae86ef99068"
     },
     "gi-crystal": {

@@ -1,7 +1,7 @@
 version: 2.0
 shards:
   gettext:
-    git: https://codeberg.org/geopjr/gettext.cr.git
+    git: https://github.com/GeopJr/gettext.cr.git
     version: 1.0.0
 
   gi-crystal:
