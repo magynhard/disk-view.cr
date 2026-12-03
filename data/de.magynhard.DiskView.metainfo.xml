@@ -210,6 +210,55 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="0.1.6" date="2026-12-03">
+      <description>
+        <p>Add headless command-line reports (--summary and --details) for all drives, partitions, and filesystems in plain text (with --units=gb|gib) and JSON.</p>
+        <p xml:lang="de">Ergänzt Kommandozeilen-Berichte (--summary und --details) für alle Laufwerke, Partitionen und Dateisysteme als Klartext (mit --units=gb|gib) und JSON.</p>
+        <p xml:lang="ar">إضافة تقارير سطر الأوامر (--summary و--details) لجميع الأقراص والأقسام وأنظمة الملفات بصيغة نص عادي (مع --units=gb|gib) وJSON.</p>
+        <p xml:lang="bg">Добавени са отчети от командния ред (--summary и --details) за всички дискове, дялове и файлови системи в обикновен текст (с --units=gb|gib) и JSON.</p>
+        <p xml:lang="bn">সব ড্রাইভ, পার্টিশন ও ফাইল সিস্টেমের জন্য সাধারণ টেক্সট (--units=gb|gib সহ) ও JSON ফরম্যাটে কমান্ড-লাইন রিপোর্ট (--summary এবং --details) যোগ করা হয়েছে।</p>
+        <p xml:lang="cs">Přidány výpisy z příkazové řádky (--summary a --details) pro všechny disky, oddíly a souborové systémy v prostém textu (s --units=gb|gib) a JSON.</p>
+        <p xml:lang="da">Tilføjet kommandolinjerapporter (--summary og --details) for alle drev, partitioner og filsystemer i almindelig tekst (med --units=gb|gib) og JSON.</p>
+        <p xml:lang="el">Προστέθηκαν αναφορές γραμμής εντολών (--summary και --details) για όλους τους δίσκους, τις κατατμήσεις και τα συστήματα αρχείων σε απλό κείμενο (με --units=gb|gib) και JSON.</p>
+        <p xml:lang="es">Se añadieron informes desde la línea de comandos (--summary y --details) para todas las unidades, particiones y sistemas de archivos en texto plano (con --units=gb|gib) y JSON.</p>
+        <p xml:lang="et">Lisatud on käsurea aruanded (--summary ja --details) kõigi ketaste, partitsioonide ja failisüsteemide kohta lihttekstina (--units=gb|gib toega) ja JSON-vormingus.</p>
+        <p xml:lang="fa">گزارش‌های خط فرمان (--summary و --details) برای همهٔ دیسک‌ها، افرازها و سامانه‌های پرونده در قالب متن ساده (با --units=gb|gib) و JSON اضافه شد.</p>
+        <p xml:lang="fi">Lisätty komentoriviraportit (--summary ja --details) kaikille asemille, osioille ja tiedostojärjestelmille pelkkänä tekstinä (--units=gb|gib) ja JSON-muodossa.</p>
+        <p xml:lang="fr">Ajout de rapports en ligne de commande (--summary et --details) pour tous les disques, partitions et systèmes de fichiers en texte brut (avec --units=gb|gib) et en JSON.</p>
+        <p xml:lang="ga">Cuireadh tuairiscí líne ordaithe (--summary agus --details) do gach tiomántán, deighilt agus córas comhad i ngnáth-théacs (le --units=gb|gib) agus in JSON leis.</p>
+        <p xml:lang="he">נוספו דוחות משורת הפקודה (--summary ו־--details) לכל הכוננים, המחיצות ומערכות הקבצים בטקסט רגיל (עם --units=gb|gib) וב־JSON.</p>
+        <p xml:lang="hi">सभी ड्राइव, विभाजन और फ़ाइल सिस्टम के लिए सादे टेक्स्ट (--units=gb|gib के साथ) और JSON में कमांड-लाइन रिपोर्ट (--summary और --details) जोड़ी गईं।</p>
+        <p xml:lang="hr">Dodana su izvješća iz naredbenog retka (--summary i --details) za sve diskove, particije i datotečne sustave u običnom tekstu (uz --units=gb|gib) i formatu JSON.</p>
+        <p xml:lang="hu">Parancssori jelentések (--summary és --details) kerültek be az összes meghajtóról, partícióról és fájlrendszerről egyszerű szövegként (--units=gb|gib támogatással) és JSON-formátumban.</p>
+        <p xml:lang="id">Menambahkan laporan baris perintah (--summary dan --details) untuk semua drive, partisi, dan sistem berkas dalam teks biasa (dengan --units=gb|gib) dan JSON.</p>
+        <p xml:lang="is">Bætt var við skipanalínuskýrslum (--summary og --details) fyrir öll drif, disksneiðar og skráakerfi sem ómótuðum texta (með --units=gb|gib) og JSON.</p>
+        <p xml:lang="it">Aggiunti rapporti da riga di comando (--summary e --details) per tutte le unità, partizioni e file system in testo semplice (con --units=gb|gib) e JSON.</p>
+        <p xml:lang="ja">すべてのドライブ、パーティション、ファイルシステムを対象に、プレーンテキスト（--units=gb|gib 対応）と JSON で出力できるコマンドラインレポート（--summary および --details）を追加しました。</p>
+        <p xml:lang="ko">모든 드라이브, 파티션 및 파일 시스템을 일반 텍스트(--units=gb|gib 지원)와 JSON으로 출력하는 명령줄 보고서(--summary 및 --details)를 추가했습니다.</p>
+        <p xml:lang="lt">Pridėtos komandų eilutės ataskaitos (--summary ir --details) visiems diskams, skaidiniams ir failų sistemoms paprastuoju tekstu (su --units=gb|gib) ir JSON formatu.</p>
+        <p xml:lang="lv">Pievienoti komandrindas pārskati (--summary un --details) par visiem diskiem, nodalījumiem un datņu sistēmām vienkāršā tekstā (ar --units=gb|gib) un JSON formātā.</p>
+        <p xml:lang="ms">Menambah laporan baris perintah (--summary dan --details) untuk semua pemacu, sekatan dan sistem fail dalam teks biasa (dengan --units=gb|gib) dan JSON.</p>
+        <p xml:lang="nb">Lagt til kommandolinjerapporter (--summary og --details) for alle stasjoner, partisjoner og filsystemer i ren tekst (med --units=gb|gib) og JSON.</p>
+        <p xml:lang="nl">Opdrachtregelrapporten (--summary en --details) toegevoegd voor alle schijven, partities en bestandssystemen in platte tekst (met --units=gb|gib) en JSON.</p>
+        <p xml:lang="pl">Dodano raporty z wiersza poleceń (--summary i --details) dla wszystkich dysków, partycji i systemów plików w postaci zwykłego tekstu (z --units=gb|gib) oraz JSON.</p>
+        <p xml:lang="pt">Adicionados relatórios de linha de comandos (--summary e --details) para todas as unidades, partições e sistemas de ficheiros em texto simples (com --units=gb|gib) e JSON.</p>
+        <p xml:lang="pt_BR">Adicionados relatórios de linha de comando (--summary e --details) para todas as unidades, partições e sistemas de arquivos em texto simples (com --units=gb|gib) e JSON.</p>
+        <p xml:lang="ro">Au fost adăugate rapoarte în linia de comandă (--summary și --details) pentru toate unitățile, partițiile și sistemele de fișiere în text simplu (cu --units=gb|gib) și JSON.</p>
+        <p xml:lang="ru">Добавлены отчёты из командной строки (--summary и --details) по всем накопителям, разделам и файловым системам в виде обычного текста (с --units=gb|gib) и JSON.</p>
+        <p xml:lang="sk">Pridané výpisy z príkazového riadka (--summary a --details) pre všetky disky, oddiely a súborové systémy v obyčajnom texte (s --units=gb|gib) a JSON.</p>
+        <p xml:lang="sr">Додати су извештаји из командне линије (--summary и --details) за све дискове, партиције и системе датотека у обичном тексту (са --units=gb|gib) и JSON формату.</p>
+        <p xml:lang="sv">Lade till kommandoradsrapporter (--summary och --details) för alla enheter, partitioner och filsystem i oformaterad text (med --units=gb|gib) och JSON.</p>
+        <p xml:lang="ta">அனைத்து இயக்கிகள், பகிர்வுகள் மற்றும் கோப்பு முறைமைகளுக்கான எளிய உரை (--units=gb|gib உடன்) மற்றும் JSON கட்டளை-வரி அறிக்கைகள் (--summary மற்றும் --details) சேர்க்கப்பட்டன.</p>
+        <p xml:lang="th">เพิ่มรายงานผ่านบรรทัดคำสั่ง (--summary และ --details) สำหรับไดรฟ์ พาร์ทิชัน และระบบแฟ้มทั้งหมดในรูปแบบข้อความธรรมดา (พร้อม --units=gb|gib) และ JSON</p>
+        <p xml:lang="tr">Tüm sürücüler, bölümler ve dosya sistemleri için düz metin (--units=gb|gib ile) ve JSON biçiminde komut satırı raporları (--summary ve --details) eklendi.</p>
+        <p xml:lang="uk">Додано звіти з командного рядка (--summary і --details) для всіх накопичувачів, розділів і файлових систем у звичайному тексті (з --units=gb|gib) та JSON.</p>
+        <p xml:lang="ur">تمام ڈرائیوز، پارٹیشنز اور فائل سسٹمز کے لیے سادہ متن (--units=gb|gib کے ساتھ) اور JSON میں کمانڈ لائن رپورٹس (--summary اور --details) شامل کی گئیں۔</p>
+        <p xml:lang="vi">Đã thêm báo cáo dòng lệnh (--summary và --details) cho tất cả ổ đĩa, phân vùng và hệ thống tệp ở dạng văn bản thuần (với --units=gb|gib) và JSON.</p>
+        <p xml:lang="zh_CN">为所有驱动器、分区和文件系统新增纯文本（支持 --units=gb|gib）和 JSON 格式的命令行报告（--summary 和 --details）。</p>
+        <p xml:lang="zh_TW">為所有磁碟、分割區與檔案系統新增純文字（支援 --units=gb|gib）與 JSON 格式的命令列報告（--summary 與 --details）。</p>
+      </description>
+      <url>https://github.com/magynhard/disk-view.cr/releases/tag/0.1.6</url>
+    </release>
     <release version="0.1.5" date="2026-12-02">
       <description>
         <p>Add a built-in AppImage updater with SHA-256 verification, a Check for Updates menu item (opening GNOME Software or Discover directly in Flatpak), CLI update flags, and signed multi-architecture Flatpak repository support (.flatpakref).</p>

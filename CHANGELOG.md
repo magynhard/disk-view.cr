@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.1.6] - 2026-12-03
+
+### Added
+- Headless command-line reports for drives, partitions, and network/other
+  filesystems (`--summary`, `--details`), supporting English plain text
+  (`--format=text`, with `--units=gb|gib`) and machine-readable JSON
+  (`--format=json`, `schema_version: 1`).
+- Unit tests and documentation for CLI disk and partition reports.
+
 ## [0.1.5] - 2026-12-02
 
 ### Added
@@ -94,6 +103,7 @@
   Italian, Polish, Korean and Japanese.
 - Application metadata, icon and installation instructions.
 
+[0.1.6]: https://github.com/magynhard/disk-view.cr/compare/0.1.5...0.1.6
 [0.1.5]: https://github.com/magynhard/disk-view.cr/compare/0.1.4...0.1.5
 [0.1.4]: https://github.com/magynhard/disk-view.cr/compare/0.1.3...0.1.4
 [0.1.3]: https://github.com/magynhard/disk-view.cr/compare/0.1.2...0.1.3
