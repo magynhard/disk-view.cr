@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.7] - 2026-12-03
+
+### Fixed
+- Preserve host GSettings schema overrides in AppImage builds (such as distro
+  window `button-layout` defaults for minimize/maximize/close buttons) by
+  removing `GSETTINGS_SCHEMA_DIR` and keeping `$APPDIR/usr/share` as a fallback
+  at the end of `XDG_DATA_DIRS`.
+
 ## [0.1.6] - 2026-12-03
 
 ### Added
@@ -103,6 +111,7 @@
   Italian, Polish, Korean and Japanese.
 - Application metadata, icon and installation instructions.
 
+[0.1.7]: https://github.com/magynhard/disk-view.cr/compare/0.1.6...0.1.7
 [0.1.6]: https://github.com/magynhard/disk-view.cr/compare/0.1.5...0.1.6
 [0.1.5]: https://github.com/magynhard/disk-view.cr/compare/0.1.4...0.1.5
 [0.1.4]: https://github.com/magynhard/disk-view.cr/compare/0.1.3...0.1.4

@@ -210,6 +210,55 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="0.1.7" date="2026-12-03">
+      <description>
+        <p>Fix AppImage builds overriding host GSettings schema defaults so desktop window controls (minimize, maximize, close) and distribution defaults are preserved.</p>
+        <p xml:lang="de">Fehler im AppImage-Build behoben, durch den Host-GSettings-Standardwerte überschrieben wurden, sodass Fensterbuttons (Minimieren, Maximieren, Schließen) und Distributions-Defaults erhalten bleiben.</p>
+        <p xml:lang="ar">إصلاح تجاوز حزم AppImage لإعدادات GSettings الافتراضية في النظام بحيث تبقى أزرار النافذة (تصغير، تكبير، إغلاق) وإعدادات التوزيعة الافتراضية محفوظة.</p>
+        <p xml:lang="bg">Поправен е проблем, при който AppImage пакетите презаписваха стандартните GSettings схеми на системата, така че бутоните на прозореца (минимизиране, максимизиране, затваряне) и настройките по подразбиране на дистрибуцията да се запазват.</p>
+        <p xml:lang="bn">AppImage বিল্ডে হোস্টের GSettings স্কিমার ডিফল্ট মান ওভাররাইড হওয়ার সমস্যা ঠিক করা হয়েছে, যাতে উইন্ডো বাটন (মিনিমাইজ, ম্যাক্সিমাইজ, ক্লোজ) এবং ডিস্ট্রিবিউশনের ডিফল্ট সেটিংস বজায় থাকে।</p>
+        <p xml:lang="cs">Opraveno přepisování výchozích schémat GSettings hostitelského systému v balíčcích AppImage, takže zůstávají zachována tlačítka okna (minimalizace, maximalizace, zavření) a výchozí nastavení distribuce.</p>
+        <p xml:lang="da">Rettet en fejl, hvor AppImage-pakker overskrev værtens GSettings-standarder, så vinduesknapper (minimer, maksimer, luk) og distributionens standardindstillinger bevares.</p>
+        <p xml:lang="el">Διορθώθηκε η αντικατάσταση των προεπιλεγμένων σχημάτων GSettings του συστήματος από τα πακέτα AppImage, ώστε να διατηρούνται τα κουμπιά παραθύρου (ελαχιστοποίηση, μεγιστοποίηση, κλείσιμο) και οι προεπιλογές της διανομής.</p>
+        <p xml:lang="es">Se corrigió que las compilaciones AppImage sobrescribieran los valores predeterminados de los esquemas GSettings del sistema, conservando los botones de ventana (minimizar, maximizar, cerrar) y los ajustes predeterminados de la distribución.</p>
+        <p xml:lang="et">Parandatud viga, kus AppImage’i järgud kirjutasid üle hosti GSettingsi vaikesätted, nii et aknanupud (minimeeri, maksimeeri, sulge) ja distributsiooni vaikeväärtused jäävad alles.</p>
+        <p xml:lang="fa">مشکل بازنویسی مقادیر پیش‌فرض طرحواره‌های GSettings میزبان در بسته‌های AppImage برطرف شد تا دکمه‌های پنجره (کوچک‌کردن، بزرگ‌کردن، بستن) و پیش‌فرض‌های توزیع حفظ شوند.</p>
+        <p xml:lang="fi">Korjattu AppImage-pakettien ongelma, jossa isäntäjärjestelmän GSettings-oletukset korvautuivat, joten ikkunapainikkeet (pienennä, suurenna, sulje) ja jakelun oletusasetukset säilyvät.</p>
+        <p xml:lang="fr">Correction d’un problème où les paquets AppImage remplaçaient les valeurs par défaut GSettings du système hôte, préservant ainsi les boutons de fenêtre (réduire, maximiser, fermer) et les réglages par défaut de la distribution.</p>
+        <p xml:lang="ga">Ceartaíodh fadhb inar sháraigh tógálacha AppImage réamhshocruithe GSettings an óstchórais, ionas go gcaomhnaítear cnaipí fuinneoige (íoslaghdaigh, uasmhéadaigh, dún) agus réamhshocruithe an dáilte.</p>
+        <p xml:lang="he">תוקנה בעיה שבה חבילות AppImage דרסו את ברירות המחדל של סכימות GSettings במערכת המארחת, כך שכפתורי החלון (מזעור, הגדלה, סגירה) וברירות המחדל של ההפצה נשמרים.</p>
+        <p xml:lang="hi">AppImage बिल्ड में होस्ट GSettings स्कीमा डिफ़ॉल्ट के ओवरराइड होने की समस्या ठीक की गई, ताकि विंडो बटन (मिनिमाइज़, मैक्सिमाइज़, क्लोज़) और डिस्ट्रिब्यूशन डिफ़ॉल्ट सुरक्षित रहें।</p>
+        <p xml:lang="hr">Ispravljeno je nadjačavanje zadanih GSettings shema glavnog sustava u AppImage paketima kako bi se sačuvali gumbi prozora (minimiziraj, maksimiziraj, zatvori) i zadane postavke distribucije.</p>
+        <p xml:lang="hu">Javítva lett, hogy az AppImage csomagok felülírták a gazdarendszer GSettings-alapértékeit, így megmaradnak az ablakgombok (kis méret, teljes méret, bezárás) és a disztribúció alapértelmezett beállításai.</p>
+        <p xml:lang="id">Memperbaiki paket AppImage yang menimpa pengaturan bawaan skema GSettings host, sehingga tombol jendela (perkecil, perbesar, tutup) dan pengaturan bawaan distribusi tetap dipertahankan.</p>
+        <p xml:lang="is">Lagað var að AppImage-pakkar yfirskrifuðu sjálfgefnar GSettings-stillingar hýsilkerfisins, þannig að gluggahnappar (lágmarka, hámarka, loka) og sjálfgefnar stillingar dreifingarinnar haldast.</p>
+        <p xml:lang="it">Risolto un problema per cui i pacchetti AppImage sovrascrivevano i valori predefiniti degli schemi GSettings dell’host, preservando i pulsanti della finestra (riduci a icona, massimizza, chiudi) e le impostazioni predefinite della distribuzione.</p>
+        <p xml:lang="ja">AppImage ビルドがホストの GSettings スキーマの既定値を上書きしていた問題を修正し、ウィンドウボタン（最小化・最大化・閉じる）やディストリビューションの既定設定が維持されるようにしました。</p>
+        <p xml:lang="ko">AppImage 빌드가 호스트의 GSettings 스키마 기본값을 덮어쓰던 문제를 수정하여 창 버튼(최소화, 최대화, 닫기)과 배포판 기본 설정이 유지되도록 했습니다.</p>
+        <p xml:lang="lt">Ištaisyta problema, dėl kurios AppImage paketai perrašydavo pagrindinės sistemos GSettings schemų numatytąsias reikšmes, todėl išsaugomi lango mygtukai (sumažinti, išdidinti, užverti) ir distribucijos numatytieji nustatymai.</p>
+        <p xml:lang="lv">Novērsta problēma, kuras dēļ AppImage pakotnes pārrakstīja resursdatora GSettings shēmu noklusējuma vērtības, saglabājot loga pogas (minimizēt, maksimizēt, aizvērt) un distribūcijas noklusējuma iestatījumus.</p>
+        <p xml:lang="ms">Membaiki binaan AppImage yang menindih nilai lalai skema GSettings hos supaya butang tetingkap (minimum, maksimum, tutup) dan tetapan lalai pengedaran dikekalkan.</p>
+        <p xml:lang="nb">Rettet en feil der AppImage-pakker overstyrte vertssystemets GSettings-standarder, slik at vindusknapper (minimer, maksimer, lukk) og distribusjonens standardinnstillinger bevares.</p>
+        <p xml:lang="nl">Probleem verholpen waarbij AppImage-pakketten de GSettings-standaardwaarden van de host overschreven, zodat vensterknoppen (minimaliseren, maximaliseren, sluiten) en distributiestandaarden behouden blijven.</p>
+        <p xml:lang="pl">Naprawiono nadpisywanie domyślnych schematów GSettings systemu gospodarza w pakietach AppImage, dzięki czemu zachowane zostają przyciski okna (minimalizuj, maksymalizuj, zamknij) oraz domyślne ustawienia dystrybucji.</p>
+        <p xml:lang="pt">Corrigido um problema em que as compilações AppImage sobrepunham as predefinições dos esquemas GSettings do sistema, preservando os botões da janela (minimizar, maximizar, fechar) e as predefinições da distribuição.</p>
+        <p xml:lang="pt_BR">Corrigido um problema em que os pacotes AppImage sobrescreviam os padrões dos esquemas GSettings do sistema, preservando os botões da janela (minimizar, maximizar, fechar) e os padrões da distribuição.</p>
+        <p xml:lang="ro">A fost remediată suprascrierea valorilor implicite ale schemelor GSettings ale sistemului gazdă în pachetele AppImage, păstrând butoanele ferestrei (minimizare, maximizare, închidere) și setările implicite ale distribuției.</p>
+        <p xml:lang="ru">Исправлена ошибка, из-за которой сборки AppImage переопределяли значения по умолчанию схем GSettings хоста; теперь сохраняются кнопки окна (свернуть, развернуть, закрыть) и системные настройки дистрибутива.</p>
+        <p xml:lang="sk">Opravené prepisovanie predvolených schém GSettings hostiteľského systému v balíkoch AppImage, takže zostávajú zachované tlačidlá okna (minimalizovať, maximalizovať, zavrieť) a predvolené nastavenia distribúcie.</p>
+        <p xml:lang="sr">Исправљено је преписивање подразумеваних GSettings шема главног система у AppImage пакетима, чиме су сачувана дугмад прозора (умањи, увећај, затвори) и подразумевана подешавања дистрибуције.</p>
+        <p xml:lang="sv">Åtgärdade att AppImage-byggen skrev över värdsystemets GSettings-standardvärden, så att fönsterknappar (minimera, maximera, stäng) och distributionens standardinställningar bevaras.</p>
+        <p xml:lang="ta">AppImage தொகுப்புகள் கணினியின் GSettings இயல்புநிலை அமைப்புகளை மேலெழுதிய பிழை சரிசெய்யப்பட்டது; இதனால் சாளர பொத்தான்கள் (சிறிதாக்கு, பெரிதாக்கு, மூடு) மற்றும் விநியோக இயல்புநிலைகள் பாதுகாக்கப்படுகின்றன.</p>
+        <p xml:lang="th">แก้ไขปัญหาที่แพ็กเกจ AppImage เขียนทับค่าเริ่มต้นของสคีมา GSettings บนระบบโฮสต์ ทำให้ปุ่มหน้าต่าง (ย่อ ขยาย ปิด) และค่าเริ่มต้นของดิสโทรยังคงอยู่ตามเดิม</p>
+        <p xml:lang="tr">AppImage paketlerinin ana sistemin GSettings şema varsayılanlarını ezmesi düzeltildi; böylece pencere düğmeleri (küçült, büyüt, kapat) ve dağıtım varsayılanları korunur.</p>
+        <p xml:lang="uk">Виправлено помилку, через яку збірки AppImage перезаписували типові значення схем GSettings хоста, завдяки чому зберігаються кнопки вікна (згорнути, розгорнути, закрити) та типові налаштування дистрибутиву.</p>
+        <p xml:lang="ur">AppImage بلڈز میں میزبان نظام کے GSettings اسکیمہ ڈیفالٹس کے اوور رائڈ ہونے کا مسئلہ حل کر دیا گیا ہے، جس سے ونڈو بٹن (منیمائز، میکسیمائز، بند) اور ڈسٹری بیوشن کی ڈیفالٹ ترتیبات برقرار رہتی ہیں۔</p>
+        <p xml:lang="vi">Đã sửa lỗi bản dựng AppImage ghi đè giá trị mặc định của lược đồ GSettings trên hệ thống máy chủ, giúp giữ nguyên các nút cửa sổ (thu nhỏ, phóng to, đóng) và thiết lập mặc định của bản phân phối.</p>
+        <p xml:lang="zh_CN">修复了 AppImage 构建覆盖宿主系统 GSettings 默认配置的问题，从而保留窗口按钮（最小化、最大化、关闭）及发行版默认设置。</p>
+        <p xml:lang="zh_TW">修正 AppImage 套件覆寫主機系統 GSettings 預設值的問題，保留視窗按鈕（最小化、最大化、關閉）與發行版預設設定。</p>
+      </description>
+      <url>https://github.com/magynhard/disk-view.cr/releases/tag/0.1.7</url>
+    </release>
     <release version="0.1.6" date="2026-12-03">
       <description>
         <p>Add headless command-line reports (--summary and --details) for all drives, partitions, and filesystems in plain text (with --units=gb|gib) and JSON.</p>
