@@ -11,11 +11,12 @@ commit style. Default branch: `master`; application ID: `de.magynhard.DiskView`.
 - `src/platform_paths.cr`: native/Flatpak host-path mapping for disk discovery.
 - `src/window.cr`: native Adwaita UI, asynchronous filesystem usage queries, and
   update banner/dialog.
-- `src/updater.cr` & `src/cli.cr`: runtime detection (`AppImage`, `Flatpak`,
-  `Native`), 24-hour startup update cooldown, GitHub Releases check, SHA-256
-  verified atomic AppImage self-update, host GNOME Software / Discover jump for
-  Flatpak, and non-interactive CLI (`--help`, `--version`, `--check-update`,
-  `--self-update --yes`, `--format=text|json`).
+- `src/updater.cr`, `src/cli.cr` & `src/cli_report.cr`: runtime detection
+  (`AppImage`, `Flatpak`, `Native`), 24-hour startup update cooldown, GitHub
+  Releases check, SHA-256 verified atomic AppImage self-update, host GNOME
+  Software / Discover jump for Flatpak, and non-interactive CLI (`--help`,
+  `--version`, `--summary`, `--details`, `--format=text|json`, `--units=gb|gib`,
+  `--check-update`, `--self-update --yes`).
 - `src/subprocess_output.cr`, `src/gtk_runtime.cr`, `src/gtk_async.cr`,
   `src/version.cr`: GIO child-process I/O, main-thread GTK/GC finalizer runtime,
   GC-safe `Gtk::UriLauncher` wrapper, and lightweight version reader.

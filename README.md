@@ -130,15 +130,28 @@ place. In Flatpak builds, **Check for Updates** opens GNOME Software or Discover
 Disk View's page when available. Keyboard shortcuts: `Ctrl+R` to refresh, `F1` for
 About, and `Ctrl+W` to close.
 
-Command-line options:
+Command-line options (run without a graphical session and never mount, unmount
+or request elevated privileges):
 
 ```sh
 disk-view --help
 disk-view --version
+disk-view --summary
+disk-view --details
+disk-view --details --format=json
+disk-view --details --units=gib
 disk-view --check-update
 disk-view --check-update --format=json
 disk-view --self-update --yes
 ```
+
+For Flatpak, use `flatpak run de.magynhard.DiskView` in place of `disk-view` and
+pass the options after the application ID. `--summary` prints a compact overview
+of drives and network/other filesystems; `--details` includes every partition,
+volume label, partition role, mount point and usage breakdown. Reports use
+English plain text by default (`--format=text`, decimal GB units unless
+`--units=gib` is set); `--format=json` emits machine-readable byte counts with
+`schema_version`.
 
 The GiB/GB buttons next to the content heading select the size units. The choice
 is stored in `$XDG_CONFIG_HOME/disk-view/size-unit`, or

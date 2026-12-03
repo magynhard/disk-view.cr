@@ -1,5 +1,6 @@
 require "json"
 require "./version"
+require "./cli_report"
 require "./updater"
 
 module DiskView::CLI
@@ -12,13 +13,22 @@ module DiskView::CLI
 
       --help                       Show this help.
       --version                    Print the version number.
+      --summary                    Print a compact overview of drives and filesystems.
+      --details                    Print a detailed report including all partitions,
+                                   volume labels, mount points, and usage figures.
+      --format=text|json           Set the output format (default: text).
+      --units=gb|gib               Set size units for text output (default: gb).
       --check-update               Check GitHub Releases for a newer Disk View version.
       --self-update                Download, SHA-256 verify, and replace the running AppImage.
-      --format=text|json           Set the output format (default: text).
       --yes                        Confirm --self-update without interactive prompts.
 
+    Disk View does not mount, unmount, or request elevated privileges on the command line.
+
     Examples:
-      disk-view --check-update
+      disk-view --summary
+      disk-view --details
+      disk-view --details --format=json
+      disk-view --details --units=gib
       disk-view --check-update --format=json
       disk-view --self-update --yes
     TEXT
@@ -28,6 +38,8 @@ module DiskView::CLI
     output : IO,
     error : IO,
     *,
+    inventory_loader : Proc(Inventory)? = nil,
+    usage_loader : Proc(Disk, {Usage?, String?})? = nil,
     update_checker : Proc(UpdateCheckResult)? = nil,
     update_installer : Proc(UpdateReleaseInfo, String, Proc(UpdateProgress, Nil), String)? = nil,
   ) : Int32
@@ -40,11 +52,16 @@ module DiskView::CLI
       return 0
     end
 
-    format = nil
+    report : String? = nil
+    format : String? = nil
+    units : SizeUnit? = nil
     update_mode : String? = nil
     assume_yes = false
     args.each do |arg|
       case arg
+      when "--summary", "--details"
+        return usage_error(error, "Choose exactly one of --summary and --details.") if report
+        report = arg
       when "--check-update", "--self-update"
         return usage_error(error, "Choose only one of --check-update and --self-update.") if update_mode
         update_mode = arg
@@ -53,15 +70,26 @@ module DiskView::CLI
       when "--format=text", "--format=json"
         return usage_error(error, "Specify --format only once.") if format
         format = arg
+      when "--units=gb", "--units=gib"
+        return usage_error(error, "Specify --units only once.") if units
+        units = arg == "--units=gib" ? SizeUnit::Binary : SizeUnit::Decimal
       when "--help", "--version"
         return usage_error(error, "#{arg} must be used on its own.")
       else
-        message = arg.starts_with?("--format") ? "Expected --format=text or --format=json." : "Unknown option or argument: #{arg.inspect}."
+        message = if arg.starts_with?("--format")
+                    "Expected --format=text or --format=json."
+                  elsif arg.starts_with?("--units")
+                    "Expected --units=gb or --units=gib."
+                  else
+                    "Unknown option or argument: #{arg.inspect}."
+                  end
         return usage_error(error, message)
       end
     end
 
     if update_mode
+      return usage_error(error, "#{update_mode} cannot be combined with #{report}.") if report
+      return usage_error(error, "--units cannot be combined with #{update_mode}.") if units
       return usage_error(error, "--yes is only valid with --self-update.") if assume_yes && update_mode != "--self-update"
       json_mode = format == "--format=json"
       return handle_update_command(
@@ -76,7 +104,21 @@ module DiskView::CLI
     end
 
     return usage_error(error, "--yes is only valid with --self-update.") if assume_yes
-    usage_error(error, "Choose --check-update or --self-update.")
+    return usage_error(error, "Choose --summary, --details, --check-update, or --self-update.") unless report
+
+    details = report == "--details"
+    inventory = inventory_loader ? inventory_loader.call : Disks.scan
+    snapshot = CLIReport.measure(inventory, usage_loader)
+
+    if format == "--format=json"
+      output.puts CLIReport.json_report(snapshot, details: details)
+    else
+      output.puts CLIReport.plain_text(snapshot, details: details, size_unit: units || SizeUnit::Decimal)
+    end
+    0
+  rescue ex : Exception
+    error.puts "disk-view: Could not produce the disk report: #{ex.message.to_s.inspect}"
+    1
   end
 
   private def handle_update_command(
