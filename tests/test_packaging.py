@@ -79,8 +79,9 @@ class PackagingTests(unittest.TestCase):
 
     def test_appimage_does_not_force_a_theme_or_display_backend(self):
         hook = (ROOT / "packaging/appimage/gtk-runtime.sh").read_text()
-        self.assertNotRegex(hook, r"(?m)^export (GTK_THEME|GDK_BACKEND)=")
+        self.assertNotRegex(hook, r"(?m)^export (GTK_THEME|GDK_BACKEND|GSETTINGS_SCHEMA_DIR)=")
         self.assertIn("GIO_MODULE_DIR", hook)
+        self.assertIn('XDG_DATA_DIRS="${XDG_DATA_DIRS:-/usr/local/share:/usr/share}:$APPDIR/usr/share"', hook)
 
     def test_release_upload_is_gated_and_builds_are_read_only(self):
         import yaml
